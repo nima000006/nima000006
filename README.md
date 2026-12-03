@@ -1,6 +1,5 @@
 # 💫 About Me:
-I'm a Front-end developer.<br>I'm expert on js, react, next<br>I'm working with tailwind, mui, antd and pure css in my projects
-
+Frontend Developer with 5+ years of experience building dashboards and multilingual portals with React, Next.js, and TypeScript.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/nima-chehreh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nimachehreh690@gmail.com) 
