@@ -1,4 +1,4 @@
-# Nima Chehreh · Frontend Developer
+# Nima Chehreh (نیما چهره) · Frontend Developer
 
 I build operational dashboards, multilingual portals, and customer-facing interfaces with **React, Next.js, and TypeScript**. I have 5+ years of professional frontend experience, from maintaining ASP.NET MVC/Razor and jQuery interfaces to building React features backed by REST APIs.
 
