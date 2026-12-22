@@ -10,7 +10,7 @@ Based in Tehran, Iran · Open to relocation to Germany
 
 **Storybook — Merged upstream** · [PR #38327](https://github.com/storybookjs/storybook/pull/38327) · [Issue #21488 (resolved)](https://github.com/storybookjs/storybook/issues/21488)
 
-Fixed a CSF 2 → CSF 3 codemod bug that could read a story or a later binding before initialization. Added regression tests and a control to ensure safe migrations still work. Both regression tests failed before the fix; all 33 focused tests passed afterward. Merged by the Storybook team on December 22, 2026. OpenAI Codex assisted with implementation, tests, and the PR draft.
+Fixed a CSF 2 → CSF 3 codemod bug that could read a story or a later binding before initialization. Added regression tests and a control to ensure safe migrations still work. Both regression tests failed before the fix; all 33 focused tests passed afterward. Merged by the Storybook team on December 22, 2026.
 
 [Other open upstream pull requests (awaiting review)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Anima000006+-user%3Anima000006)
 
