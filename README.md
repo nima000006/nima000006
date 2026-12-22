@@ -6,6 +6,14 @@ Based in Tehran, Iran · Open to relocation to Germany
 
 [Portfolio](https://portfolio-phi-ruby-kor5gi6o1g.vercel.app/) · [Experience and education](https://portfolio-phi-ruby-kor5gi6o1g.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/nima-chehreh/)
 
+## Open Source Contributions
+
+**Storybook — Merged upstream** · [PR #38327](https://github.com/storybookjs/storybook/pull/38327) · [Issue #21488 (resolved)](https://github.com/storybookjs/storybook/issues/21488)
+
+Fixed a CSF 2 → CSF 3 codemod bug that could read a story or a later binding before initialization. Added regression tests and a control to ensure safe migrations still work. Both regression tests failed before the fix; all 33 focused tests passed afterward. Merged by the Storybook team on December 22, 2026. OpenAI Codex assisted with implementation, tests, and the PR draft.
+
+[Other open upstream pull requests (awaiting review)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Anima000006+-user%3Anima000006)
+
 ## Professional work
 
 - **Samim Group:** I build student-service interfaces with React, Next.js, and Ant Design, including campus operations and multilingual admissions, and built a Persian landing page. These are isolated demos using sample data, not live university systems: [Admin Panel](https://adminpanel-mock.vercel.app/) · [F-Student](https://fstudent-mock.vercel.app/en) · [Landing Page](https://landing-nextjs-mock.vercel.app/fa).
