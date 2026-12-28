@@ -12,6 +12,10 @@ Based in Tehran, Iran · Open to relocation to Germany
 
 Fixed a CSF 2 → CSF 3 codemod bug that could read a story or a later binding before initialization. Added regression tests and a control to ensure safe migrations still work. Both regression tests failed before the fix; all 33 focused tests passed afterward. Merged by the Storybook team on December 22, 2026.
 
+**MDX — Issue-resolution contribution (PR closed without merge)** · [PR #2704](https://github.com/mdx-js/mdx/pull/2704) · [Issue #2701 (resolved)](https://github.com/mdx-js/mdx/issues/2701)
+
+Proposed synchronous Node.js loader hooks for `module.registerHooks()`, including regression tests and documentation. All 271 workspace API tests passed; [Codecov reported 100% coverage](https://github.com/mdx-js/mdx/pull/2704#issuecomment-8124569766) on the proposed change. The maintainers [landed their own implementation](https://github.com/mdx-js/mdx/commit/4adb8d53ef59fff72122d3d45b1c68664a8fdf73) on December 27, 2026, explicitly referencing both proposed PRs and resolving the issue.
+
 [Other open upstream pull requests (awaiting review)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Anima000006+-user%3Anima000006)
 
 ## Professional work
