@@ -16,6 +16,10 @@ Fixed a CSF 2 → CSF 3 codemod bug that could read a story or a later binding b
 
 Proposed synchronous Node.js loader hooks for `module.registerHooks()`, including regression tests and documentation. All 271 workspace API tests passed; [Codecov reported 100% coverage](https://github.com/mdx-js/mdx/pull/2704#issuecomment-8124569766) on the proposed change. The maintainers [landed their own implementation](https://github.com/mdx-js/mdx/commit/4adb8d53ef59fff72122d3d45b1c68664a8fdf73) on December 27, 2026, explicitly referencing both proposed PRs and resolving the issue.
 
+**Forge Dashboard — Accessibility testing contribution (maintainer fix merged)** · [Issue #5883 (completed)](https://github.com/alrayyes/forge-dashboard/issues/5883) · [Maintainer’s acknowledgement](https://github.com/alrayyes/forge-dashboard/issues/5883#issuecomment-7833759963)
+
+Suggested testing distinct accessible descriptions for multiple locked actions using Playwright's `toHaveAccessibleDescription`, with a [small regression fixture](https://github.com/alrayyes/forge-dashboard/issues/5883#issuecomment-7819348272). The maintainer confirmed the test gap, found colliding DOM IDs during investigation, and merged their own [PR #7833](https://github.com/alrayyes/forge-dashboard/pull/7833) on December 18, 2026. Issue #5883 was marked completed on December 25. This was an issue-resolution contribution, not a pull request authored by me.
+
 [Other open upstream pull requests (awaiting review)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Anima000006+-user%3Anima000006)
 
 ## Professional work
