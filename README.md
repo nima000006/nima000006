@@ -20,6 +20,10 @@ Proposed synchronous Node.js loader hooks for `module.registerHooks()`, includin
 
 Suggested testing distinct accessible descriptions for multiple locked actions using Playwright's `toHaveAccessibleDescription`, with a [small regression fixture](https://github.com/alrayyes/forge-dashboard/issues/5883#issuecomment-7819348272). The maintainer confirmed the test gap, found colliding DOM IDs during investigation, and merged their own [PR #7833](https://github.com/alrayyes/forge-dashboard/pull/7833) on December 18, 2026. Issue #5883 was marked completed on December 25. This was an issue-resolution contribution, not a pull request authored by me.
 
+**FlashBoard — Browser regression test contribution (implemented by maintainer)** · [Next.js Discussion #104041](https://github.com/vercel/next.js/discussions/104041#discussioncomment-20956699) · [Maintainer's response](https://github.com/vercel/next.js/discussions/104041#discussioncomment-20969405)
+
+Suggested a deterministic regression scenario in which an older successful response completes after a newer authorization failure. The maintainer adopted the scenario in SDK 0.7.0, adding [browser coverage for both HTTP 401 and 403](https://github.com/NexusFox88/FlashBoard/blob/899f26f16b1f4eeb64cad52f1e41e67dd6b1e5a6/integrations/sdk/browser.mjs#L333-L390) to ensure stale chart data stays cleared. This was a discussion contribution, not a pull request authored by me.
+
 [Other open upstream pull requests (awaiting review)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Anima000006+-user%3Anima000006)
 
 ## Professional work
